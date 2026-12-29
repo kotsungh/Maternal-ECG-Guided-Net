@@ -108,11 +108,11 @@ Please use the pinned PyTorch version. With PyTorch 2.6 or later, resuming from 
 
 ### 1. Download
 
-| Dataset | Used for | Maternal reference channel |
-|:--|:--|:--|
-| [FECGSYNDB](https://physionet.org/content/fecgsyndb/1.0.0/) | Training and testing | Yes (channels 33–34) |
-| [ADFECGDB](https://physionet.org/content/adfecgdb/1.0.0/) | Training and testing | Not included |
-| [PCDB, Challenge 2013 Set A](https://physionet.org/content/challenge-2013/1.0.0/) | Testing only | Not included |
+| Dataset | Used for |
+|:--|:--|
+| [FECGSYNDB](https://physionet.org/content/fecgsyndb/1.0.0/) | Training and testing |
+| [ADFECGDB](https://physionet.org/content/adfecgdb/1.0.0/) | Training and testing |
+| [PCDB, Challenge 2013 Set A](https://physionet.org/content/challenge-2013/1.0.0/) | Testing only |
 
 ### 2. Preprocess
 
