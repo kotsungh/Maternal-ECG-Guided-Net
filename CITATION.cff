@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "MEG-Net: Maternal ECG-Guided Neural Network for Fetal ECG Extraction"
+type: software
+authors:
+  - family-names: Hsu
+    given-names: Ko-Tsung
+repository-code: "https://github.com/kotsungh/Maternal-ECG-Guided-Net"
+license: MIT
+version: 1.0.0
+keywords:
+  - fetal ECG
+  - non-invasive fetal ECG extraction
+  - source separation
+  - deep learning
+  - biomedical signal processing
+preferred-citation:
+  type: article
+  title: "Maternal ECG-guided neural network for improved fetal electrocardiogram extraction"
+  authors:
+    - family-names: Hsu
+      given-names: Ko-Tsung
+    - family-names: Nguyen
+      given-names: "Trong N."
+    - family-names: Krishnan
+      given-names: "Anita N."
+    - family-names: Govindan
+      given-names: Rathinaswamy
+    - family-names: Shekhar
+      given-names: Raj
+  journal: "Biomedical Signal Processing and Control"
+  volume: 99
+  start: 106793
+  year: 2025
+  doi: 10.1016/j.bspc.2024.106793

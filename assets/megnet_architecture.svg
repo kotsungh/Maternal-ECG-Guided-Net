@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" width="1240" height="560" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="MEG-Net architecture: a maternal ECG encoder guides an abdominal ECG encoder through feature subtraction at each level, followed by a decoder that outputs the fetal ECG">
+<defs><marker id="h" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8c959f"/></marker></defs>
+<rect width="1240" height="560" rx="8" fill="#ffffff"/>
+<path d="M122 380.0 V468 H1142 V383.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)" stroke-dasharray="5 4"/>
+<path d="M224 370.0 V452 H1040 V373.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)" stroke-dasharray="5 4"/>
+<path d="M326 361.0 V436 H938 V364.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)" stroke-dasharray="5 4"/>
+<path d="M428 353.0 V420 H836 V356.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)" stroke-dasharray="5 4"/>
+<path d="M530 346.0 V404 H734 V349.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)" stroke-dasharray="5 4"/>
+<text x="26" y="136" font-size="14" fill="#24292f" text-anchor="start" font-weight="600">Maternal</text>
+<text x="26" y="154" font-size="14" fill="#24292f" text-anchor="start" font-weight="600">ECG</text>
+<text x="16" y="314" font-size="14" fill="#24292f" text-anchor="start" font-weight="600">Abdominal</text>
+<text x="16" y="332" font-size="14" fill="#24292f" text-anchor="start" font-weight="600">ECG</text>
+<rect x="102.0" y="78.0" width="40" height="124" rx="5" fill="#d9485f"/>
+<text x="122" y="69.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">16 × 1024</text>
+<path d="M142.0 140 H201.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<path d="M173.0 140 V303" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<rect x="204.0" y="88.0" width="40" height="104" rx="5" fill="#d9485f"/>
+<text x="224" y="79.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">32 × 512</text>
+<path d="M244.0 140 H303.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<path d="M275.0 140 V303" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<rect x="306.0" y="97.0" width="40" height="86" rx="5" fill="#d9485f"/>
+<text x="326" y="88.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">64 × 256</text>
+<path d="M346.0 140 H405.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<path d="M377.0 140 V303" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<rect x="408.0" y="105.0" width="40" height="70" rx="5" fill="#d9485f"/>
+<text x="428" y="96.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">128 × 128</text>
+<path d="M448.0 140 H507.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<path d="M479.0 140 V303" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<rect x="510.0" y="112.0" width="40" height="56" rx="5" fill="#d9485f"/>
+<text x="530" y="103.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">256 × 64</text>
+<path d="M550.0 140 H581.0 V303" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<rect x="102.0" y="256.0" width="40" height="124" rx="5" fill="#3b6fb6"/>
+<text x="122" y="247.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">16 × 1024</text>
+<path d="M142.0 318 H159.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<path d="M184.0 318 H201.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<circle cx="173.0" cy="318" r="11" fill="#24292f"/><rect x="168.0" y="316.8" width="10" height="2.4" fill="#fff"/>
+<rect x="204.0" y="266.0" width="40" height="104" rx="5" fill="#3b6fb6"/>
+<text x="224" y="257.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">32 × 512</text>
+<path d="M244.0 318 H261.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<path d="M286.0 318 H303.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<circle cx="275.0" cy="318" r="11" fill="#24292f"/><rect x="270.0" y="316.8" width="10" height="2.4" fill="#fff"/>
+<rect x="306.0" y="275.0" width="40" height="86" rx="5" fill="#3b6fb6"/>
+<text x="326" y="266.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">64 × 256</text>
+<path d="M346.0 318 H363.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<path d="M388.0 318 H405.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<circle cx="377.0" cy="318" r="11" fill="#24292f"/><rect x="372.0" y="316.8" width="10" height="2.4" fill="#fff"/>
+<rect x="408.0" y="283.0" width="40" height="70" rx="5" fill="#3b6fb6"/>
+<text x="428" y="274.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">128 × 128</text>
+<path d="M448.0 318 H465.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<path d="M490.0 318 H507.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<circle cx="479.0" cy="318" r="11" fill="#24292f"/><rect x="474.0" y="316.8" width="10" height="2.4" fill="#fff"/>
+<rect x="510.0" y="290.0" width="40" height="56" rx="5" fill="#3b6fb6"/>
+<text x="530" y="281.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">256 × 64</text>
+<path d="M550.0 318 H567.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<path d="M592.0 318 H609.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<circle cx="581.0" cy="318" r="11" fill="#24292f"/><rect x="576.0" y="316.8" width="10" height="2.4" fill="#fff"/>
+<rect x="612.0" y="296.0" width="40" height="44" rx="5" fill="#5b4a9e"/>
+<text x="632" y="287.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">512 × 32</text>
+<rect x="714.0" y="290.0" width="40" height="56" rx="5" fill="#2f9264"/>
+<text x="734" y="281.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">256 × 64</text>
+<path d="M652.0 318 H711.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<rect x="816.0" y="283.0" width="40" height="70" rx="5" fill="#2f9264"/>
+<text x="836" y="274.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">128 × 128</text>
+<path d="M754.0 318 H813.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<rect x="918.0" y="275.0" width="40" height="86" rx="5" fill="#2f9264"/>
+<text x="938" y="266.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">64 × 256</text>
+<path d="M856.0 318 H915.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<rect x="1020.0" y="266.0" width="40" height="104" rx="5" fill="#2f9264"/>
+<text x="1040" y="257.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">32 × 512</text>
+<path d="M958.0 318 H1017.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<rect x="1122.0" y="256.0" width="40" height="124" rx="5" fill="#2f9264"/>
+<text x="1142" y="247.0" font-size="12" fill="#57606a" text-anchor="middle" font-weight="400">16 × 1024</text>
+<path d="M1060.0 318 H1119.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<path d="M1162.0 318 H1186.0" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#h)"/>
+<text x="1192.0" y="314" font-size="14" fill="#24292f" text-anchor="start" font-weight="600">Fetal</text>
+<text x="1192.0" y="332" font-size="14" fill="#24292f" text-anchor="start" font-weight="600">ECG</text>
+<text x="16" y="34" font-size="18" fill="#24292f" text-anchor="start" font-weight="700">MEG-Net</text>
+<text x="104" y="34" font-size="13" fill="#57606a" text-anchor="start" font-weight="400">feature maps are labelled channels × length</text>
+<rect x="20" y="499" width="14" height="14" rx="3" fill="#d9485f"/>
+<text x="42" y="510" font-size="13" fill="#24292f" text-anchor="start" font-weight="400">2 × (Conv k=5, BN, GELU), AvgPool</text>
+<rect x="20" y="525" width="14" height="14" rx="3" fill="#3b6fb6"/>
+<text x="42" y="536" font-size="13" fill="#24292f" text-anchor="start" font-weight="400">2 × (Conv k=7, BN, GELU), AvgPool</text>
+<rect x="330" y="499" width="14" height="14" rx="3" fill="#5b4a9e"/>
+<text x="352" y="510" font-size="13" fill="#24292f" text-anchor="start" font-weight="400">Bottleneck: 2 × (Conv k=7, BN, GELU)</text>
+<rect x="330" y="525" width="14" height="14" rx="3" fill="#2f9264"/>
+<text x="352" y="536" font-size="13" fill="#24292f" text-anchor="start" font-weight="400">TransposedConv, 2 × (Conv k=7, BN, GELU)</text>
+<circle cx="680" cy="506" r="8" fill="#24292f"/><rect x="676" y="505" width="8" height="2" fill="#fff"/>
+<text x="696" y="510" font-size="13" fill="#24292f" text-anchor="start" font-weight="400">Subtraction guidance: concat(A, tanh(A − M))</text>
+<path d="M668 532 H692" stroke="#8c959f" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="700" y="536" font-size="13" fill="#24292f" text-anchor="start" font-weight="400">Skip connection (concatenation)</text>
+</svg>
